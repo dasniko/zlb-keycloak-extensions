@@ -9,7 +9,7 @@
 	<version>999.0.0-SNAPSHOT</version>
 
 	<properties>
-		<copied-code.version>0.1.0</copied-code.version>
+		<copied-code.version>0.2.0</copied-code.version>
 		<git-commit-id.version>10.0.1</git-commit-id.version>
 		<keycloak.version>26.8.2</keycloak.version>
 		<maven.compiler.release>21</maven.compiler.release>
